@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.7.2
+- The progress card shows a live log, with Revit's own messages and percentage.
+- The interface now uses the Forma name everywhere.
+
+## v1.7.1
+- The full destination path is now visible under "Copy to".
+
+## v1.7.0
+- New 3-panel window: Copy from, Copy to, Action.
+- Account profile with the Hub ID, and a new progress card with a bar for every model.
+- "Go to new folder" and "Open in Forma" buttons when the copy finishes.
+- Rounded corners on windows, cards, fields and buttons.
+
 ## v1.6.0 - 2026-12-01
 - Adds Revit 2022 (supported: 2022-2027).
 

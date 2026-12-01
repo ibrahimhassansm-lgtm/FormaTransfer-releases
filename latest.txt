@@ -1,8 +1,9 @@
-version=1.6.0
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net48.dll|0b190fc4869335d228d765ce7f4c8aa40c400d2c582000600e3f0cf882d05a21
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net48.dll|0b190fc4869335d228d765ce7f4c8aa40c400d2c582000600e3f0cf882d05a21
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net48.dll|0b190fc4869335d228d765ce7f4c8aa40c400d2c582000600e3f0cf882d05a21
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net8.dll|18c8b1a069d58fbd7896de9483aab643db426e9647efd5cfe1f02c6c00fb83fc
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net8.dll|18c8b1a069d58fbd7896de9483aab643db426e9647efd5cfe1f02c6c00fb83fc
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.6.0/FormaTransfer_net8.dll|18c8b1a069d58fbd7896de9483aab643db426e9647efd5cfe1f02c6c00fb83fc
-note=Adds Revit 2022 (supported: 2022-2027).
+version=1.7.2
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net48.dll|6b7bf92138f482865d3ebec34976eb34f5969cf0016f9888c09d2c7bca65ae3a
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net48.dll|6b7bf92138f482865d3ebec34976eb34f5969cf0016f9888c09d2c7bca65ae3a
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net48.dll|6b7bf92138f482865d3ebec34976eb34f5969cf0016f9888c09d2c7bca65ae3a
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net8.dll|1b83c73ec706072f3b616b193eb0129f71151fe53638e6dc32cf50b0df831c30
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net8.dll|1b83c73ec706072f3b616b193eb0129f71151fe53638e6dc32cf50b0df831c30
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.7.2/FormaTransfer_net8.dll|1b83c73ec706072f3b616b193eb0129f71151fe53638e6dc32cf50b0df831c30
+note=The progress card shows a live log, with Revit's own messages and percentage.
+note=The interface now uses the Forma name everywhere.
