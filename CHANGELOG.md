@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.8.0
+- The same model can be copied more than once: to the same folder with different names, or to several folders.
+- New "Add this copy" button and "Copies in the list" in the Action panel. Each entry keeps its own destination and naming.
+- Links are repointed inside each copy, and each model is downloaded only once.
+
 ## v1.7.2
 - The progress card shows a live log, with Revit's own messages and percentage.
 - The interface now uses the Forma name everywhere.
